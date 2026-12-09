@@ -1,3 +1,11 @@
+> ## ⚠️ NOT IN USE
+>
+> This repository is no longer worked on. The code moved to **[cdiamonds/FiscalizeCloud](https://github.com/cdiamonds/FiscalizeCloud)**, folder `connectors/Xero`, on 25 Nov 2026.
+>
+> Until Xero's first release from FiscalizeCloud, this repository is only for an urgent fix to the live version.
+>
+> All history is kept here for reference. Do not start new work in this repository.
+
 # FiscalizeXero
 
 ZIMRA fiscalization service for Xero. Customers connect their Xero organisation over OAuth, and the service
